@@ -162,6 +162,25 @@ jobs:
           echo "下載步驟結果：${{ steps.download.outcome }}"
           echo "最新交易日：${BEFORE:-none} → ${AFTER}"
 
+          # ⭐⭐ 盤後資料最早 14:00 前後才出（13:30 收盤）。在那之前「最新交易日沒往前走」
+          #    是**預期中的正常狀態**，不是異常 ⇒ 不該推播警告。
+          #    ⚠️ 病根是 GitHub 的排程延遲：cron 設台灣 17:00，實測延後 9~13 小時，
+          #    變成隔天凌晨 2~6 點才跑（11-26 02:53／11-27 02:42／12-01 05:46），
+          #    而那時昨天的資料主班早就拿到、今天的盤還沒開。
+          #    ⛔ 守門員的 12 小時攔不住它（11/30 15:30 → 12/01 05:46 差 14.3 小時）。
+          #    ⇒ 2026-12-01 06:32 就是這樣發出一則「沒有拿到新的交易日資料」的誤報。
+          #
+          # ⛔⛔ 只擋**通知**，不擋閘門：stale 仍然會跳過重建／部署／commit。
+          #    真正的失敗由 `Notify on failure` 負責；14:00 之後的 stale（颱風假、
+          #    下載失敗）照常警告，偵測能力沒有被削弱。
+          HOUR=$(TZ=Asia/Taipei date '+%H')
+          if [ "$HOUR" -lt 14 ]; then
+            echo "too_early=true" >> $GITHUB_OUTPUT
+            echo "⏰ 現在台灣時間 ${HOUR} 點，早於 14:00 —— 這個時段沒有新交易日是正常的，不推播"
+          else
+            echo "too_early=false" >> $GITHUB_OUTPUT
+          fi
+
           if [ "$AFTER" = "none" ] || [ "$AFTER" = "$BEFORE" ]; then
             echo "stale=true" >> $GITHUB_OUTPUT
             echo "last=${BEFORE:-none}" >> $GITHUB_OUTPUT
@@ -313,8 +332,10 @@ jobs:
       # 已知的國定假日在 check_holiday 就擋掉了，不會走到這裡。
       # 會走到這裡的是：臨時休市（颱風假）、盤後資料還沒出就手動跑、下載失敗。
       # ⭐ 這三種都是「該讓他知道」的，不是雜訊 —— 2026-10-23 那次就是沒人收到通知。
+      # ⛔ too_early 只擋掉「清晨跑、本來就不會有新資料」那一類誤報。
+      #    14:00 之後的 stale（臨時休市、下載失敗）照常推播。
       - name: Notify stale data
-        if: steps.check_holiday.outputs.skip != 'true' && steps.freshness.outputs.stale == 'true'
+        if: steps.check_holiday.outputs.skip != 'true' && steps.freshness.outputs.stale == 'true' && steps.freshness.outputs.too_early != 'true'
         run: |
           LAST="${{ steps.freshness.outputs.last }}"
           curl -s -X POST https://pomodoro-bot.juria-orch.workers.dev \
