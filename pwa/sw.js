@@ -1,4 +1,4 @@
-var CACHE_NAME = 'stock-viewer-20261204081333';
+var CACHE_NAME = 'stock-viewer-20261207083200';
 var ASSETS = ['./index.html', './manifest.json', './icons/icon-144.png', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', function(e) {
