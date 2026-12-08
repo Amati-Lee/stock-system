@@ -1,75 +1,41 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "threshold": 8,
-  "scanned": 12191,
+  "scanned": 12245,
   "alerts": [
     {
-      "code": "6245",
-      "name": "立端",
-      "close": 107.0,
-      "chg_pct": 9.86,
-      "volume": 19291,
-      "avg_volume": 1163,
-      "score": 12,
-      "hurst": 0.576,
-      "reasons": [
-        "10日內漲停",
-        "爆量16.6倍",
-        "突破20日高",
-        "創60日新高",
-        "突破布林上軌",
-        "偏趨勢H=0.576"
-      ],
-      "market": "上櫃"
-    },
-    {
-      "code": "5490",
-      "name": "同亨",
-      "close": 35.1,
-      "chg_pct": 7.83,
-      "volume": 23508,
-      "avg_volume": 1977,
+      "code": "1476",
+      "name": "儒鴻",
+      "close": 401.5,
+      "chg_pct": 10.0,
+      "volume": 4261,
+      "avg_volume": 2828,
       "score": 11,
-      "hurst": 0.532,
+      "hurst": 0.415,
       "reasons": [
         "10日內漲停",
-        "爆量11.9倍",
+        "增量1.5倍",
         "突破20日高",
         "創60日新高",
-        "突破布林上軌"
-      ],
-      "market": "上櫃"
-    },
-    {
-      "code": "6690",
-      "name": "安碁資訊",
-      "close": 302.5,
-      "chg_pct": 7.84,
-      "volume": 7816,
-      "avg_volume": 1721,
-      "score": 10,
-      "hurst": 0.409,
-      "reasons": [
-        "10日內漲停",
-        "爆量4.5倍",
-        "突破20日高",
-        "創60日新高",
+        "穿越MA20",
+        "穿越MA10",
         "突破布林上軌",
-        "偏回歸H=0.409"
+        "偏回歸H=0.415"
       ],
-      "market": "上櫃"
+      "market": "上市"
     },
     {
       "code": "6590",
       "name": "普鴻",
-      "close": 116.5,
-      "chg_pct": 9.91,
-      "volume": 272,
-      "avg_volume": 581,
-      "score": 10,
+      "close": 128.0,
+      "chg_pct": 9.87,
+      "volume": 1455,
+      "avg_volume": 574,
+      "score": 11,
       "hurst": 0.612,
       "reasons": [
         "10日內漲停",
+        "增量2.5倍",
         "突破20日高",
         "創60日新高",
         "突破布林上軌",
@@ -78,20 +44,126 @@
       "market": "上櫃"
     },
     {
-      "code": "00792B",
-      "name": "",
-      "close": 31.15,
-      "chg_pct": 0.23,
-      "volume": 130,
-      "avg_volume": 168,
-      "score": 9,
-      "hurst": 0.644,
+      "code": "3022",
+      "name": "威強電",
+      "close": 80.6,
+      "chg_pct": 9.96,
+      "volume": 3799,
+      "avg_volume": 986,
+      "score": 11,
+      "hurst": 0.634,
       "reasons": [
+        "10日內漲停",
+        "爆量3.9倍",
+        "突破20日高",
+        "突破布林上軌",
+        "趨勢持續H=0.634"
+      ],
+      "market": "上市"
+    },
+    {
+      "code": "6263",
+      "name": "普萊德",
+      "close": 166.0,
+      "chg_pct": 9.57,
+      "volume": 1101,
+      "avg_volume": 139,
+      "score": 10,
+      "hurst": 0.557,
+      "reasons": [
+        "10日內漲停",
+        "爆量7.9倍",
+        "突破20日高",
+        "突破布林上軌",
+        "偏趨勢H=0.557"
+      ],
+      "market": "上櫃"
+    },
+    {
+      "code": "1477",
+      "name": "聚陽",
+      "close": 274.0,
+      "chg_pct": 9.82,
+      "volume": 3991,
+      "avg_volume": 2769,
+      "score": 10,
+      "hurst": 0.665,
+      "reasons": [
+        "10日內漲停",
         "突破20日高",
         "創60日新高",
+        "突破布林上軌",
+        "趨勢持續H=0.665"
+      ],
+      "market": "上市"
+    },
+    {
+      "code": "3529",
+      "name": "力旺",
+      "close": 2950.0,
+      "chg_pct": 3.51,
+      "volume": 5688,
+      "avg_volume": 1148,
+      "score": 10,
+      "hurst": 0.565,
+      "reasons": [
+        "10日內漲停",
+        "爆量5.0倍",
+        "突破20日高",
+        "突破布林上軌",
+        "偏趨勢H=0.565"
+      ],
+      "market": "上櫃"
+    },
+    {
+      "code": "8050",
+      "name": "廣積",
+      "close": 57.1,
+      "chg_pct": 9.6,
+      "volume": 3257,
+      "avg_volume": 927,
+      "score": 10,
+      "hurst": 0.598,
+      "reasons": [
+        "10日內漲停",
+        "爆量3.5倍",
+        "突破20日高",
+        "突破布林上軌",
+        "偏趨勢H=0.598"
+      ],
+      "market": "上櫃"
+    },
+    {
+      "code": "715935",
+      "name": "",
+      "close": 1.3,
+      "chg_pct": 26.21,
+      "volume": 849,
+      "avg_volume": 228,
+      "score": 9,
+      "hurst": null,
+      "reasons": [
+        "10日內漲停",
+        "爆量3.7倍",
         "穿越MA20",
-        "穿越MA10",
-        "趨勢持續H=0.644"
+        "穿越MA10"
+      ],
+      "market": ""
+    },
+    {
+      "code": "716316",
+      "name": "",
+      "close": 0.57,
+      "chg_pct": 29.55,
+      "volume": 946,
+      "avg_volume": 219,
+      "score": 9,
+      "hurst": null,
+      "reasons": [
+        "10日內漲停",
+        "爆量4.3倍",
+        "穿越MA20",
+        "穿越MA10"
       ],
       "market": ""
     },
@@ -113,229 +185,225 @@
       "market": ""
     },
     {
-      "code": "00991B",
+      "code": "712301",
       "name": "",
-      "close": 15.09,
-      "chg_pct": 0.33,
-      "volume": 207,
-      "avg_volume": 1037,
+      "close": 0.84,
+      "chg_pct": 3.7,
+      "volume": 703,
+      "avg_volume": 166,
       "score": 9,
-      "hurst": 0.76,
+      "hurst": null,
+      "reasons": [
+        "10日內漲停",
+        "爆量4.2倍",
+        "穿越MA20",
+        "穿越MA10"
+      ],
+      "market": ""
+    },
+    {
+      "code": "00779B",
+      "name": "",
+      "close": 27.91,
+      "chg_pct": 0.65,
+      "volume": 324,
+      "avg_volume": 390,
+      "score": 9,
+      "hurst": 0.659,
       "reasons": [
         "突破20日高",
         "創60日新高",
         "穿越MA20",
         "穿越MA10",
-        "趨勢持續H=0.76"
+        "趨勢持續H=0.659"
       ],
       "market": ""
     },
     {
-      "code": "1731",
-      "name": "美吾華",
-      "close": 21.55,
-      "chg_pct": 4.11,
-      "volume": 712,
-      "avg_volume": 161,
-      "score": 9,
-      "hurst": 0.455,
+      "code": "00781B",
+      "name": "",
+      "close": 27.23,
+      "chg_pct": 0.41,
+      "volume": 633,
+      "avg_volume": 345,
+      "score": 8,
+      "hurst": 0.677,
       "reasons": [
-        "爆量4.4倍",
+        "增量1.8倍",
         "突破20日高",
-        "創60日新高",
-        "穿越MA20"
+        "穿越MA20",
+        "穿越MA10",
+        "趨勢持續H=0.677"
+      ],
+      "market": ""
+    },
+    {
+      "code": "8016",
+      "name": "矽創",
+      "close": 257.5,
+      "chg_pct": 9.81,
+      "volume": 978,
+      "avg_volume": 924,
+      "score": 8,
+      "hurst": 0.63,
+      "reasons": [
+        "10日內漲停",
+        "穿越MA20",
+        "穿越MA10",
+        "趨勢持續H=0.63"
       ],
       "market": "上市"
     },
     {
-      "code": "00697B",
+      "code": "712323",
       "name": "",
-      "close": 36.07,
-      "chg_pct": 0.5,
-      "volume": 374,
-      "avg_volume": 512,
-      "score": 9,
-      "hurst": 0.691,
-      "reasons": [
-        "突破20日高",
-        "創60日新高",
-        "穿越MA20",
-        "穿越MA10",
-        "趨勢持續H=0.691"
-      ],
-      "market": ""
-    },
-    {
-      "code": "4174",
-      "name": "浩鼎",
-      "close": 86.1,
-      "chg_pct": 9.96,
-      "volume": 4140,
-      "avg_volume": 1858,
-      "score": 9,
-      "hurst": 0.534,
-      "reasons": [
-        "10日內漲停",
-        "增量2.2倍",
-        "突破20日高",
-        "創60日新高",
-        "突破布林上軌"
-      ],
-      "market": "上櫃"
-    },
-    {
-      "code": "00967B",
-      "name": "",
-      "close": 9.07,
-      "chg_pct": 0.44,
-      "volume": 867,
-      "avg_volume": 725,
-      "score": 8,
-      "hurst": 0.665,
-      "reasons": [
-        "突破20日高",
-        "創60日新高",
-        "穿越MA20",
-        "趨勢持續H=0.665"
-      ],
-      "market": ""
-    },
-    {
-      "code": "00849B",
-      "name": "",
-      "close": 38.51,
-      "chg_pct": 0.23,
-      "volume": 204,
-      "avg_volume": 325,
-      "score": 8,
-      "hurst": 0.592,
-      "reasons": [
-        "突破20日高",
-        "創60日新高",
-        "穿越MA20",
-        "穿越MA10",
-        "偏趨勢H=0.592"
-      ],
-      "market": ""
-    },
-    {
-      "code": "712986",
-      "name": "",
-      "close": 0.84,
-      "chg_pct": 6.33,
-      "volume": 572,
-      "avg_volume": 133,
+      "close": 0.58,
+      "chg_pct": 5.45,
+      "volume": 440,
+      "avg_volume": 105,
       "score": 8,
       "hurst": null,
       "reasons": [
         "10日內漲停",
-        "爆量4.3倍",
+        "爆量4.2倍",
         "穿越MA20"
       ],
       "market": ""
     },
     {
-      "code": "717955",
+      "code": "710816",
       "name": "",
-      "close": 0.96,
-      "chg_pct": 31.51,
-      "volume": 1599,
-      "avg_volume": 533,
+      "close": 0.69,
+      "chg_pct": -8.0,
+      "volume": 1242,
+      "avg_volume": 358,
       "score": 8,
-      "hurst": null,
+      "hurst": 0.743,
       "reasons": [
         "10日內漲停",
-        "爆量3.0倍",
-        "突破20日高"
+        "爆量3.5倍",
+        "趨勢持續H=0.743"
       ],
       "market": ""
     },
     {
-      "code": "00695B",
-      "name": "",
-      "close": 35.42,
-      "chg_pct": 0.45,
-      "volume": 75,
-      "avg_volume": 282,
+      "code": "6245",
+      "name": "立端",
+      "close": 113.0,
+      "chg_pct": 5.61,
+      "volume": 41137,
+      "avg_volume": 2061,
       "score": 8,
-      "hurst": 0.661,
+      "hurst": 0.576,
       "reasons": [
-        "突破20日高",
-        "創60日新高",
-        "穿越MA20",
-        "趨勢持續H=0.661"
-      ],
-      "market": ""
-    },
-    {
-      "code": "3609",
-      "name": "三一東林",
-      "close": 36.6,
-      "chg_pct": 4.27,
-      "volume": 788,
-      "avg_volume": 403,
-      "score": 8,
-      "hurst": 0.613,
-      "reasons": [
-        "增量2.0倍",
-        "突破20日高",
-        "創60日新高",
+        "10日內漲停",
+        "爆量20.0倍",
         "突破布林上軌",
-        "趨勢持續H=0.613"
+        "偏趨勢H=0.576"
       ],
       "market": "上櫃"
     },
     {
-      "code": "00764B",
+      "code": "715661",
       "name": "",
-      "close": 27.52,
-      "chg_pct": 0.22,
-      "volume": 2455,
-      "avg_volume": 6439,
+      "close": 0.61,
+      "chg_pct": 8.93,
+      "volume": 1525,
+      "avg_volume": 423,
       "score": 8,
-      "hurst": 0.652,
+      "hurst": null,
       "reasons": [
-        "突破20日高",
-        "創60日新高",
-        "穿越MA20",
-        "趨勢持續H=0.652"
+        "10日內漲停",
+        "爆量3.6倍",
+        "穿越MA20"
       ],
       "market": ""
     },
     {
-      "code": "00945B",
-      "name": "",
-      "close": 14.57,
-      "chg_pct": 0.14,
-      "volume": 2801,
-      "avg_volume": 3076,
+      "code": "6166",
+      "name": "凌華",
+      "close": 102.5,
+      "chg_pct": 9.51,
+      "volume": 2513,
+      "avg_volume": 921,
       "score": 8,
-      "hurst": 0.63,
+      "hurst": 0.671,
       "reasons": [
+        "10日內漲停",
+        "增量2.7倍",
+        "突破20日高",
+        "趨勢持續H=0.671"
+      ],
+      "market": "上市"
+    },
+    {
+      "code": "00853B",
+      "name": "",
+      "close": 27.25,
+      "chg_pct": 0.44,
+      "volume": 1516,
+      "avg_volume": 1010,
+      "score": 8,
+      "hurst": 0.65,
+      "reasons": [
+        "增量1.5倍",
         "突破20日高",
         "創60日新高",
-        "穿越MA20",
-        "趨勢持續H=0.63"
+        "穿越MA10",
+        "趨勢持續H=0.65"
       ],
       "market": ""
     },
     {
-      "code": "00791B",
+      "code": "00687B",
       "name": "",
-      "close": 58.1,
-      "chg_pct": 0.43,
-      "volume": 100,
-      "avg_volume": 101,
+      "close": 27.68,
+      "chg_pct": 0.54,
+      "volume": 7739,
+      "avg_volume": 19306,
       "score": 8,
-      "hurst": 0.586,
+      "hurst": 0.66,
       "reasons": [
         "突破20日高",
         "創60日新高",
+        "穿越MA20",
+        "趨勢持續H=0.66"
+      ],
+      "market": ""
+    },
+    {
+      "code": "00931B",
+      "name": "",
+      "close": 13.33,
+      "chg_pct": 0.53,
+      "volume": 2319,
+      "avg_volume": 3622,
+      "score": 8,
+      "hurst": 0.713,
+      "reasons": [
+        "突破20日高",
+        "創60日新高",
+        "穿越MA20",
+        "趨勢持續H=0.713"
+      ],
+      "market": ""
+    },
+    {
+      "code": "6658",
+      "name": "聯策",
+      "close": 147.5,
+      "chg_pct": 9.67,
+      "volume": 356,
+      "avg_volume": 313,
+      "score": 8,
+      "hurst": 0.751,
+      "reasons": [
+        "10日內漲停",
         "穿越MA20",
         "穿越MA10",
-        "偏趨勢H=0.586"
+        "趨勢持續H=0.751"
       ],
-      "market": ""
+      "market": "上市"
     }
   ]
 }
