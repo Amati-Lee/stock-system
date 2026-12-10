@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-09",
-  "trade_date": "20261209",
+  "date": "2026-12-10",
+  "trade_date": "20261210",
   "count": 8,
   "stocks": {
     "3005": {
       "name": "神基",
-      "price": 100.0,
+      "price": 104.0,
       "targets": {
         "積極進場": {
           "target_price": 100,
-          "diff_pct": 0.0,
-          "hit": true,
+          "diff_pct": 4.0,
+          "hit": false,
           "note": "95-100 進場區，建倉 2/3"
         },
         "穩健進場": {
           "target_price": 90,
-          "diff_pct": 11.1,
+          "diff_pct": 15.6,
           "hit": false,
           "note": "除息參考價附近，PE 10.7 倍"
         },
         "保守進場": {
           "target_price": 88,
-          "diff_pct": 13.6,
+          "diff_pct": 18.2,
           "hit": false,
           "note": "定期定額，每月 1 張"
         }
@@ -37,57 +37,57 @@
       "stop_loss": 78,
       "institutional": {
         "foreign": [
+          947,
           -78,
           66,
           -520,
-          -692,
-          -63
+          -692
         ],
         "trust": [
+          0,
           -1,
           -5,
           -4,
-          -23,
-          -9
+          -23
         ],
         "dealer": [
+          25,
           14,
           43,
           116,
-          44,
-          83
+          44
         ],
         "total": [
+          972,
           -64,
           104,
           -408,
-          -670,
-          11
+          -670
         ]
       },
       "triggered": [
-        "積極進場"
+        "foreign_big_buy"
       ]
     },
     "3023": {
       "name": "信邦",
-      "price": 279.0,
+      "price": 296.5,
       "targets": {
         "積極進場": {
           "target_price": 275,
-          "diff_pct": 1.5,
+          "diff_pct": 7.8,
           "hit": false,
           "note": "275 元合理進場區，第一批不超過 1/3，等回測 260 再加碼"
         },
         "穩健進場": {
           "target_price": 240,
-          "diff_pct": 16.2,
+          "diff_pct": 23.5,
           "hit": false,
           "note": "PE 回到 18 倍區間，下檔風險較小"
         },
         "保守進場": {
           "target_price": 230,
-          "diff_pct": 21.3,
+          "diff_pct": 28.9,
           "hit": false,
           "note": "等 Q2 財報（8月中旬）數字驗證後再決定，重點看綠能是否止血"
         }
@@ -103,55 +103,58 @@
       "stop_loss": 200,
       "institutional": {
         "foreign": [
+          874,
           39,
           -37,
           -513,
-          -29,
-          407
+          -29
         ],
         "trust": [
+          227,
           -4,
           -6,
           705,
-          486,
-          -2
+          486
         ],
         "dealer": [
+          37,
           23,
           38,
           29,
-          -3,
-          5
+          -3
         ],
         "total": [
+          1137,
           58,
           -5,
           221,
-          454,
-          409
+          454
         ]
       },
-      "triggered": []
+      "triggered": [
+        "trust_buy",
+        "foreign_big_buy"
+      ]
     },
     "4931": {
       "name": "新盛力",
-      "price": 145.5,
+      "price": 149.5,
       "targets": {
         "積極進場": {
           "target_price": 150,
-          "diff_pct": -3.0,
+          "diff_pct": -0.3,
           "hit": true,
           "note": "拉回月線分批介入，第一批不超過部位 1/4"
         },
         "穩健進場": {
           "target_price": 140,
-          "diff_pct": 3.9,
+          "diff_pct": 6.8,
           "hit": false,
           "note": "拉回 130-140（季線位置），PE 回到 35 倍以下"
         },
         "保守進場": {
           "target_price": 130,
-          "diff_pct": 11.9,
+          "diff_pct": 15.0,
           "hit": false,
           "note": "等 Q1 財報+4月營收數字驗證後再決定"
         }
@@ -167,32 +170,32 @@
       "stop_loss": 110,
       "institutional": {
         "foreign": [
+          145,
           -360,
           248,
           -9,
-          -798,
-          -111
+          -798
         ],
         "trust": [
           -1,
+          -1,
           0,
           -6,
-          -5,
-          -1
+          -5
         ],
         "dealer": [
+          3,
           -7,
           24,
           -76,
-          -43,
-          78
+          -43
         ],
         "total": [
+          146,
           -368,
           272,
           -91,
-          -847,
-          -34
+          -847
         ]
       },
       "triggered": [
@@ -201,23 +204,23 @@
     },
     "6197": {
       "name": "佳必琪",
-      "price": 201.5,
+      "price": 208.5,
       "targets": {
         "積極進場": {
           "target_price": 175,
-          "diff_pct": 15.1,
+          "diff_pct": 19.1,
           "hit": false,
           "note": "回到月線附近，分批 1/3"
         },
         "穩健進場": {
           "target_price": 160,
-          "diff_pct": 25.9,
+          "diff_pct": 30.3,
           "hit": false,
           "note": "PE 回到 15 倍區間"
         },
         "保守進場": {
           "target_price": 150,
-          "diff_pct": 34.3,
+          "diff_pct": 39.0,
           "hit": false,
           "note": "等 Q1 財報確認"
         }
@@ -230,11 +233,11 @@
       "stop_loss": 140,
       "institutional": {
         "foreign": [
+          88,
           53,
           230,
           39,
-          -62,
-          236
+          -62
         ],
         "trust": [
           0,
@@ -244,41 +247,41 @@
           0
         ],
         "dealer": [
+          27,
           -12,
           14,
           -40,
-          -10,
-          4
+          -10
         ],
         "total": [
+          115,
           41,
           244,
           0,
-          -72,
-          240
+          -72
         ]
       },
       "triggered": []
     },
     "6285": {
       "name": "啟碁",
-      "price": 197.5,
+      "price": 211.0,
       "targets": {
         "積極進場": {
           "target_price": 215,
-          "diff_pct": -8.1,
+          "diff_pct": -1.9,
           "hit": true,
           "note": "200-215 進場區，分批先 1/3 部位"
         },
         "穩健進場": {
           "target_price": 185,
-          "diff_pct": 6.8,
+          "diff_pct": 14.1,
           "hit": false,
           "note": "拉回 180-185（季線）再加碼到 2/3"
         },
         "保守進場": {
           "target_price": 180,
-          "diff_pct": 9.7,
+          "diff_pct": 17.2,
           "hit": false,
           "note": "等 6 月 SpaceX IPO 訊息明朗化再決定"
         }
@@ -294,57 +297,59 @@
       "stop_loss": 160,
       "institutional": {
         "foreign": [
+          1809,
           -533,
           -1812,
           1046,
-          -454,
-          1445
+          -454
         ],
         "trust": [
+          1068,
           -65,
           733,
           238,
-          -70,
-          605
+          -70
         ],
         "dealer": [
+          490,
           -245,
           306,
           -100,
-          -358,
-          735
+          -358
         ],
         "total": [
+          3366,
           -844,
           -773,
           1184,
-          -882,
-          2785
+          -882
         ]
       },
       "triggered": [
-        "積極進場"
+        "積極進場",
+        "trust_buy",
+        "foreign_big_buy"
       ]
     },
     "3081": {
       "name": "聯亞",
-      "price": 1695.0,
+      "price": 1690.0,
       "targets": {
         "積極進場": {
           "target_price": 2200,
-          "diff_pct": -23.0,
+          "diff_pct": -23.2,
           "hit": true,
           "note": "跌破 BB 中軌 2428，技術面轉弱但為長期佈局點"
         },
         "穩健進場": {
           "target_price": 2000,
-          "diff_pct": -15.2,
+          "diff_pct": -15.5,
           "hit": true,
           "note": "接近 BB 下軌上方，技術面明顯支撐區，風險報酬比較優"
         },
         "保守進場": {
           "target_price": 2400,
-          "diff_pct": -29.4,
+          "diff_pct": -29.6,
           "hit": true,
           "note": "回測 2300-2400 前高區間確認企穩後進場，觀察量能放大"
         }
@@ -360,61 +365,60 @@
       "stop_loss": 2350,
       "institutional": {
         "foreign": [
+          36,
           -402,
           246,
           -341,
-          186,
-          123
+          186
         ],
         "trust": [
+          -148,
           224,
           -2,
           -92,
-          115,
-          80
+          115
         ],
         "dealer": [
+          -18,
           -20,
           4,
           -4,
-          -4,
-          16
+          -4
         ],
         "total": [
+          -130,
           -198,
           248,
           -436,
-          296,
-          219
+          296
         ]
       },
       "triggered": [
         "積極進場",
         "穩健進場",
         "保守進場",
-        "stop_loss",
-        "trust_buy"
+        "stop_loss"
       ]
     },
     "8054": {
       "name": "安國",
-      "price": 63.2,
+      "price": 63.8,
       "targets": {
         "積極進場": {
           "target_price": 103.5,
-          "diff_pct": -38.9,
+          "diff_pct": -38.4,
           "hit": true,
           "note": "突破短期下降趨勢線，量能放大確認反轉"
         },
         "穩健進場": {
           "target_price": 100,
-          "diff_pct": -36.8,
+          "diff_pct": -36.2,
           "hit": true,
           "note": "整數關卡支撐，等底部確認訊號"
         },
         "保守進場": {
           "target_price": 95,
-          "diff_pct": -33.5,
+          "diff_pct": -32.8,
           "hit": true,
           "note": "接近前低支撐區，風險報酬比最佳"
         }
@@ -430,11 +434,11 @@
       "stop_loss": 90,
       "institutional": {
         "foreign": [
+          -227,
           -337,
           -118,
           -106,
-          530,
-          158
+          530
         ],
         "trust": [
           0,
@@ -444,18 +448,18 @@
           0
         ],
         "dealer": [
+          -1,
           -2,
           1,
           -11,
-          9,
-          8
+          9
         ],
         "total": [
+          -228,
           -339,
           -116,
           -117,
-          540,
-          166
+          540
         ]
       },
       "triggered": [
@@ -467,23 +471,23 @@
     },
     "4749": {
       "name": "新應材",
-      "price": 635.0,
+      "price": 630.0,
       "targets": {
         "積極進場": {
           "target_price": 1200,
-          "diff_pct": -47.1,
+          "diff_pct": -47.5,
           "hit": true,
           "note": "短線追高至1190-1200區間，設定緊密停損在1150以防快速回檔"
         },
         "穩健進場": {
           "target_price": 1000,
-          "diff_pct": -36.5,
+          "diff_pct": -37.0,
           "hit": true,
           "note": "回檔至布林中軌附近，PE回到合理區間再考慮"
         },
         "保守進場": {
           "target_price": 850,
-          "diff_pct": -25.3,
+          "diff_pct": -25.9,
           "hit": true,
           "note": "回檔20-30%後進場較安全，等基本面驗證"
         }
@@ -499,32 +503,32 @@
       "stop_loss": 1150,
       "institutional": {
         "foreign": [
+          -44,
           -37,
           51,
           25,
-          -119,
-          53
+          -119
         ],
         "trust": [
+          1,
           19,
           19,
           31,
-          0,
-          48
+          0
         ],
         "dealer": [
+          -1,
           -3,
           8,
           -23,
-          -8,
-          16
+          -8
         ],
         "total": [
+          -44,
           -21,
           78,
           34,
-          -127,
-          117
+          -127
         ]
       },
       "triggered": [
